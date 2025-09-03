@@ -1,0 +1,56 @@
+html {
+  scroll-behavior: smooth;
+}
+.topBar{
+    display: flex;
+    background-color: rgb(204, 242, 245);
+    justify-content: space-between;
+    padding: 5px 50px;
+}
+.imgg{
+    width: 100px;
+    border-radius:100px;
+    margin-left:10px;
+}
+.Navbar{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(228, 214, 20);
+    color:rgb(7, 7, 7);
+    padding:10px;
+    align-items: center;
+}
+.menu{
+    display: flex;
+    list-style-type: none;
+    column-gap:20px;
+}
+.btn1{
+    background-color: rgb(255, 255, 255);
+    color: black;
+    border: none;
+    border-radius: 5px;
+    width:100px;
+    padding:15px 0px;
+    margin-right: 20px;
+}
+.bannerImg{
+    width:100%;
+    height:75vh;
+    object-fit: cover;
+    object-position:center;
+}
+.abImg{
+    width:100%;
+}
+.pText{
+    text-align: justify;
+}
+.cd{
+    height:100px;
+    object-fit: cover;
+}
+.foot{
+    width:50%;
+    border-radius:10px;
+}
